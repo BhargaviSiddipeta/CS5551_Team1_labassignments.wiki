@@ -19,7 +19,7 @@ Screenshot for Android Studio Installation
 
 ![](https://github.com/BhargaviSiddipeta/CS5551_Team1_labassignments/blob/master/Documentation/AndroidStudio.png)
 
-Node Npn Ionic
+Node Npn Ionic versionsinstalled
 
 ![](https://github.com/BhargaviSiddipeta/CS5551_Team1_labassignments/blob/master/Documentation/Node_Npn_Ionic.png)
 
